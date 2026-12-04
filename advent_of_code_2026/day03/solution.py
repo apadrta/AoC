@@ -13,7 +13,7 @@ def get_args():
     """
     # Assign description to the help doc
     parser = argparse.ArgumentParser(
-        description='Advent of code 2026 day 2')
+        description='Advent of code 2026 day 3')
 
     # Add arguments
     parser.add_argument(
